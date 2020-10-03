@@ -86,3 +86,5 @@
 `./install_all.sh`
 - install third-party
 `./install_all.sh`
+
+See [this](https://jtreminio.com/blog/running-docker-containers-as-current-host-user/) for make current host user to running container
