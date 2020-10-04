@@ -67,16 +67,11 @@ and [this](https://linuxize.com/post/how-to-add-user-to-sudoers-in-ubuntu/)
 		
 `usermod -aG sudo cellid`
 
-* switch to cellid
-
-`su - cellid`
-* open bash shell
-
-`bash`	
-
 ### 6. Clone git from pyslam
 - Sign in as cellid user name
 `su - cellid`
+- open bash shell
+`bash`	
 - go to home directory
 `cd ~`
 - Get pyslam
