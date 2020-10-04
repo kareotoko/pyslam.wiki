@@ -40,6 +40,8 @@
 ### 3. Build an image
 `docker built -t pyslam .`
 
+## Start from here If you already build the images
+
 ### 4. Run a container from above image
 1. If you run container under MacOS
 `docker run -it -e DISPLAY=$IP:0 -e XAUTHORITY=/.Xauthority --net host -v /tmp/.X11-unix:/tmp/.X11-unix -v ~/.Xauthority:/.Xauthority --name tespyslamxhost pyslam bash`
@@ -82,8 +84,7 @@ and [this](https://linuxize.com/post/how-to-add-user-to-sudoers-in-ubuntu/)
 - install pre-request for cmake
 `sudo apt-get install build-essential cmake`
 - install base on your need
-`./install_all.sh`
-- install third-party
-`./install_all.sh`
+`. install_all.sh`
+
 
 See [this](https://jtreminio.com/blog/running-docker-containers-as-current-host-user/) for make current host user to running container
