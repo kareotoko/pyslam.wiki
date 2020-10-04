@@ -41,7 +41,9 @@
 `docker built -t pyslam .`
 
 ### 4. Run a container from above image
-`docker run -it --name tes-pyslam pyslam`
+1. If you run container under MacOS
+`docker run -it -e DISPLAY=$IP:0 -e XAUTHORITY=/.Xauthority --net host -v /tmp/.X11-unix:/tmp/.X11-unix -v ~/.Xauthority:/.Xauthority --name tespyslamxhost pyslam bash`
+note: read [this](https://techsparx.com/software-development/docker/display-x11-apps.html) before for pre-request
 
 ### 5. Create a user name, group, etc
 * follow [this](http://www.upubuntu.com/2011/07/how-to-create-new-user-account-from.html)
