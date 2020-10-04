@@ -4,7 +4,7 @@
 ### 1.  Create a Dockerfile
 > `FROM ubuntu:18.04`
 
-> `RUN apt-get update && apt-get install -y dialog apt-utils gnupg gnupg1 gnupg2 code here`
+> `RUN apt-get update && apt-get install -y dialog apt-utils gnupg gnupg1 gnupg2`
 
 > `RUN apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys A1715D88E1DF1F24`
 
