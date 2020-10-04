@@ -75,7 +75,7 @@ and [this](https://linuxize.com/post/how-to-add-user-to-sudoers-in-ubuntu/)
 - go to home directory
 `cd ~`
 - Get pyslam
-`git clone --recursive https://github.com/luigifreda/pyslam.git pyslam`
+`sudo git clone --recursive https://github.com/kareotoko/pyslam.git pyslam`
 ### 7. Install pyslam
 - go to pyslam directory
 `cd pyslam`
