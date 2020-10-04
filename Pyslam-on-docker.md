@@ -57,21 +57,23 @@ note: read [this](https://techsparx.com/software-development/docker/display-x11-
 `chown cellid /home/cellid`
 
 `chgrp cellid /home/cellid`
+
+* sudo command has not yet installed, therefore follow [this link](https://www.cyberciti.biz/faq/debian-ubuntu-rhel-centos-linux-bash-sudo-command-not-found/)
+and [this](https://linuxize.com/post/how-to-add-user-to-sudoers-in-ubuntu/)
+
+`apt-get install sudo`
+
+- add cellid as sudoers group
+		
+`usermod -aG sudo cellid`
+
 * switch to cellid
 
 `su - cellid`
 * open bash shell
 
-`bash`
-* sudo command has net yet installed, therefore follow [this link](https://www.cyberciti.biz/faq/debian-ubuntu-rhel-centos-linux-bash-sudo-command-not-found/)
-		
-- exit from user
-		
-`exit`
-		
-- add cellid as sudoers group
-		
-`usermod -aG sudo cellid`
+`bash`	
+
 ### 6. Clone git from pyslam
 - Sign in as cellid user name
 `su - cellid`
