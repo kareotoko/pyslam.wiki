@@ -41,10 +41,16 @@
 `docker built -t pyslam .`
 
 ## Start from here If you already build the images
+Prerequest:
 
+`apt-get emacs`
+
+`pip install example --use-feature=2020-resolver`
 ### 4. Run a container from above image
-1. If you run container under MacOS
+- If you run container under MacOS:
+
 `docker run -it -e DISPLAY=$IP:0 -e XAUTHORITY=/.Xauthority --net host -v /tmp/.X11-unix:/tmp/.X11-unix -v ~/.Xauthority:/.Xauthority --name tespyslamxhost pyslam bash`
+
 note: read [this](https://techsparx.com/software-development/docker/display-x11-apps.html) before for pre-request
 
 ### 5. Create a user name, group, etc
@@ -56,9 +62,9 @@ note: read [this](https://techsparx.com/software-development/docker/display-x11-
 
 `mkdir /home/cellid`
 
-`chown cellid /home/cellid`
+`chown -R cellid /home/cellid`
 
-`chgrp cellid /home/cellid`
+`chgrp -R cellid /home/cellid`
 
 * sudo command has not yet installed, therefore follow [this link](https://www.cyberciti.biz/faq/debian-ubuntu-rhel-centos-linux-bash-sudo-command-not-found/)
 and [this](https://linuxize.com/post/how-to-add-user-to-sudoers-in-ubuntu/)
@@ -85,6 +91,7 @@ and [this](https://linuxize.com/post/how-to-add-user-to-sudoers-in-ubuntu/)
 `sudo apt-get install build-essential cmake`
 - install base on your need
 `. install_all.sh`
-
+ 
+note: make sure that all file in pyslam already under ownership of user not root
 
 See [this](https://jtreminio.com/blog/running-docker-containers-as-current-host-user/) for make current host user to running container
