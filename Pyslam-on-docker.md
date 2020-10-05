@@ -92,6 +92,8 @@ and [this](https://linuxize.com/post/how-to-add-user-to-sudoers-in-ubuntu/)
 - install base on your need
 `. install_all.sh`
  
-note: make sure that all file in pyslam already under ownership of user not root
+notes: 
+- make sure that all file in pyslam already under ownership of user not root
+- considering to adjust "make -j8" to "make -j2" if you don't have so much ram, such as in: pyslam/install_thirdparty.sh and also increase the CPU, Memory, and SWAP in Docker Desktop>Preferences>Resources
 
 See [this](https://jtreminio.com/blog/running-docker-containers-as-current-host-user/) for make current host user to running container
